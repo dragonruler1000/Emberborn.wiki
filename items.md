@@ -1,7 +1,7 @@
 # Items
 
 This section covers all items added by the mod. Most are materials used in recipes, while some provide potion-like effects when consumed.
-See the [Recipes](recipes.md) page for crafting details.
+See the [Recipes](recipes) page for crafting details.
 
 ---
 
@@ -21,7 +21,7 @@ A basic alloy ingot used in various crafting recipes.
 A soft metal used in crafting and alloying.
 
 * **Use:** Crafting material only
-* **Recipe:** See [Recipes → Ingots](recipes.md#ingots)
+* **Recipe:** See [Recipes → Ingots](recipes#ingots)
 
 ---
 
@@ -30,7 +30,7 @@ A soft metal used in crafting and alloying.
 An alloy of copper and tin, stronger than its base metals.
 
 * **Use:** Crafting material only
-* **Recipe:** See [Recipes → Ingots](recipes.md#ingots)
+* **Recipe:** See [Recipes → Ingots](recipes#ingots)
 
 ---
 
@@ -39,7 +39,7 @@ An alloy of copper and tin, stronger than its base metals.
 A metal used primarily in brass alloying.
 
 * **Use:** Crafting material only
-* **Recipe:** See [Recipes → Ingots](recipes.md#ingots)
+* **Recipe:** See [Recipes → Ingots](recipes#ingots)
 
 ---
 
@@ -48,7 +48,7 @@ A metal used primarily in brass alloying.
 An alloy of copper and zinc, useful in advanced recipes.
 
 * **Use:** Crafting material only
-* **Recipe:** See [Recipes → Ingots](recipes.md#ingots)
+* **Recipe:** See [Recipes → Ingots](recipes#ingots)
 
 ---
 
@@ -57,7 +57,7 @@ An alloy of copper and zinc, useful in advanced recipes.
 A refined, strong alloy used in late-game crafting.
 
 * **Use:** Crafting material only
-* **Recipe:** See [Recipes → Ingots](recipes.md#ingots)
+* **Recipe:** See [Recipes → Ingots](recipes#ingots)
 
 ---
 
@@ -68,7 +68,7 @@ A refined, strong alloy used in late-game crafting.
 A consumable vial that grants the player **Strength** and **Resistance** for a short time.
 
 * **Use:** Right-click to drink and gain effects
-* **Recipe:** See [Recipes → Vials](recipes.md#vials)
+* **Recipe:** See [Recipes → Vials](recipes#vials)
 
 ---
 
@@ -77,4 +77,4 @@ A consumable vial that grants the player **Strength** and **Resistance** for a s
 A consumable vial that grants the player **Night Vision** for a short time.
 
 * **Use:** Right-click to drink and gain effects
-* **Recipe:** See [Recipes → Vials](recipes.md#vials)
+* **Recipe:** See [Recipes → Vials](recipes#vials)
