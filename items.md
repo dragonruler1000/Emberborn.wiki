@@ -12,7 +12,7 @@ See the [Recipes](recipes.md) page for crafting details.
 A basic alloy ingot used in various crafting recipes.
 
 * **Use:** Crafting material only
-* **Recipe:** See [Recipes → Ingots](recipes.md#ingots)
+* **Recipe:** See [Recipes → Ingots](recipies#ingots)
 
 ---
 
